@@ -1,0 +1,1 @@
+Feel free to use it at your own risk. [TrickMyIdea](http://www.trickmyidea.com/) is not responsible for any kind of damages that occur with the use.
